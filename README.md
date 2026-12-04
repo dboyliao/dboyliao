@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hi, I'm dboy 👋
+
+[![@dboyliao's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=dboyliao&theme=0)](https://git-wrapped.com/2026/dboyliao)
 
 <!--
 **dboyliao/dboyliao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
